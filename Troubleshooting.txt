@@ -1,0 +1,21 @@
+
+## Troubleshooting 🔧
+
+If you get stuck:
+
+**Problem:** "I can't find the upload button!"
+**Solution:** Look for "Add file" → "Upload files"
+
+**Problem:** "Files won't drag and drop!"
+**Solution:** Click "choose your files" and select them manually
+
+**Problem:** "It says I need to sign in!"
+**Solution:** Make sure you're logged into GitHub (check top right corner)
+
+
+What do you want to do next? 🚀
+- Add more features to your tool?
+- Learn how others can download and use it?
+- Make a video showing how it works?
+
+Tell me what you'd like to do! I'm here to help! 😊
